@@ -1,0 +1,11 @@
+{
+  "id": "com.cosmos.kernel.tkg",
+  "name": "Linux-TKG",
+  "version": "1.0.0",
+  "kind": "tool",
+  "entry": "index.html",
+  "permissions": [],
+  "provides": [
+    "tkg"
+  ]
+}

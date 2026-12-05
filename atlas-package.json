@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "com.cosmos.kernel.tkg",
+  "name": "Linux-TKG",
+  "version": "1.0.0",
+  "kind": "tool",
+  "appDir": "app",
+  "summary": "Linux-TKG: a kernel build script — you pick scheduler, tick rate and arch tuning, then it builds.",
+  "description": "Linux-TKG: a kernel build script — you pick scheduler, tick rate and arch tuning, then it builds.",
+  "author": "Cosmos Project",
+  "license": "MIT",
+  "tags": [
+    "kernel",
+    "cli",
+    "tui"
+  ],
+  "entry": "index.html",
+  "provides": [
+    "tkg"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "kernel": "tkg",
+  "label": "Linux-TKG",
+  "upstream": "https://github.com/Frogging-Family/linux-tkg",
+  "scheduler": "user choice at build time (MuQSS/BMQ/EEVDF)",
+  "preempt": "user choice at build time",
+  "tick": "user choice at build time",
+  "tcp": "BBR (mainline)",
+  "features": [
+    "kernel build script",
+    "choose scheduler and tick rate",
+    "choose CPU architecture optimisations before building"
+  ],
+  "description": "Linux-TKG: a kernel build script — you pick scheduler, tick rate and arch tuning, then it builds."
+}
